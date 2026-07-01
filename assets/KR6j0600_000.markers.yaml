@@ -1,0 +1,10 @@
+canonical_identifier: bkk:krp/KR6j0600/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: line-break, offset: 0, content: '', id: KR6j0600_T_000-0886a14, ed: T, 'n': 0886a14}
+  - {type: line-break, offset: 0, content: '', id: KR6j0600_T_000-0886a15, ed: T, 'n': 0886a15}
+  - {type: line-break, offset: 0, content: '', id: KR6j0600_T_000-0886a16, ed: T, 'n': 0886a16}
+  body: []
+  back: []
+hash: sha256:2e9dcb14caa539b51c360bb92cf8bf2bffbf8a89398ab09e8ed2e6e5404d1681
